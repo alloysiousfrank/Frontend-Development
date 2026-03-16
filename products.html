@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Products</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">VYNTRA</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="cart.html">Cart <span id="cartCount">0</span></a>
+
+</nav>
+
+</header>
+
+
+<section class="products">
+
+<h1>Products</h1>
+
+<div class="grid">
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+<h3>Smartphone</h3>
+
+<p>$499</p>
+
+<a href="product.html" class="btn">View</a>
+
+<button onclick="addToCart('Smartphone',499)">Add to Cart</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+
+<h3>Fashion Jacket</h3>
+
+<p>$120</p>
+
+<button onclick="addToCart('Jacket',120)">Add to Cart</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794">
+
+<h3>Learning Book</h3>
+
+<p>$25</p>
+
+<button onclick="addToCart('Book',25)">Add to Cart</button>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+
+<h3>Air Purifier</h3>
+
+<p>$199</p>
+
+<button onclick="addToCart('Air Purifier',199)">Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
